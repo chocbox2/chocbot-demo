@@ -1,1 +1,279 @@
-This is the Chocbot Demo Site.
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" type="image/x-icon" href="images/logo.png">  
+  <title>Chocbot</title>
+  <link
+      href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css"
+      rel="stylesheet"
+    />
+    <link 
+       href="https://fonts.googleapis.com/css2?family=Poppins:wght@100;300;400;500;700;800&display=swap"
+       rel="stylesheet"
+    />
+  <link rel="stylesheet" href="style.css"/>
+</head>
+
+<body>
+    <!-- Top Header Buttons -->
+    <header class="header">
+        <a href="#home" class="logo">
+            <span>Chocbot</span>
+        </a>
+        <i class="bx bx-menu" id="menu-icon"></i>
+        <nav class="navbar">
+            <a href="#home">Home</a>
+            <a href="#commands">Commands</a>
+            <a href="#misc">Misc. Commands</a>
+        </nav>
+    </header>
+
+    <!-- Home Section -->
+    <section class="home" id="home">
+
+        <div class="home-content">
+            <h1><span>Chocbot</span></h1>
+            <h3>BTD6 Index <span>Discord Bot</span></h3>
+            <p>Chocbot is a Discord bot for the BTD6 Index community, developed to assist with
+            visualizing BTD6 player-created challenge information for a competitive community of over 3,700 members, used over 60,000 times. <br>
+            This site covers all commands available with the bot.
+            </p>
+        </div>
+
+        <div class="home-img">
+            <img src="images/logo.png" alt="Chocbot logo">
+        </div>
+    </section>
+
+    <!-- Command List Section -->
+    <section class="home" id="commands">
+         <div class="home-img">
+            <img src="images/command-logo.png" alt="Commands logo">
+        </div>
+        <div class="home-content">
+            <h1><span>Command List</span></h1>
+            <p>
+                For all commands, you can use acronyms or common abbreviations for tower or map names. You also must pick which challenge to display,
+                the 2TC, 2MPC, or 2TCC challenge. You can also print text output of these images if desired.
+            </p>
+            <h2><a href="#challenge-lb"><span>challenge-lb</span></a></h2>
+            <h2><a href="#lb"><span>leaderboard</span></a></h2>
+           <h2><a href="#missing"><span>print-missing-completions</span></a></h2>
+           <h2><a href="#specified"><span>print-specified-challenges</span></a></h2>
+           <h2><a href="#profile"><span>profile</span></a></h2>
+           <h2><a href="#special-missing"><span>special-missing-completions</span></a></h2>
+           <h2><a href="#specific"><span>specific-leaderboard</span></a></h2>
+        </div>
+
+    </section>
+
+    <section class="feature" id="challenge-lb">
+        <div class="feature-img">
+            <img src="images/1-challenge-lb.png" alt="Challenge Point Leaderboard">
+        </div>
+
+        <div class="feature-content">
+            <h2><span>challenge-lb</span></h2>
+            <p>
+            Outputs a leaderboard of the top challenges, sorted by a special points algorithm to determine the most "unique" challenge completions. <br>
+             <br>
+            <b>Parameters: </b> <br>
+           <b> top-or-bottom </b>: Choose whether to sort ascending or descending <br>
+            <b>amount </b>: # of combos to print <br>
+           <b> start-rank </b>: the rank to start printing at <br>
+            </p>
+        </div>
+    </section>
+
+    <!-- leaderboard -->
+    <section class="feature" id="lb">
+        <div class="feature-img">
+            <img src="images/2-leaderboard.png" alt="General Leaderboard">
+        </div>
+
+        <div class="feature-content">
+            <h2><span>leaderboard</span></h2>
+            <p>
+           Outputs a general leaderboard of all towers, maps, or people sorted by the specified factor<br> <br>
+            
+            <b>Parameters: </b> <br>
+           <b> type</b>: Select the thing that is being compared. For example: selecting Maps will print a lb of all the maps in the game <br>
+            <b>sort-factor</b>: choose whether to sort the lb by completion amount, points, or average points <br>
+            <b>og</b>: Select if you want to base the LB only on OG combos<br>
+           <b> start-rank </b>: Only used for People leaderboards, use to start the lb at a rank other than #1, as people lb only shows up to 100<br>
+                </p>
+        </div>
+    </section>
+
+    <!-- print-missing-completions -->
+    <section class="feature" id="missing">
+        <div class="feature-img">
+            <img src="images/3-print-missing-completions.png" alt="Print Missing Completions">
+        </div>
+
+        <div class="feature-content">
+            <h2><span>print-missing-completions</span></h2>
+            <p>
+            Prints the given tower/combo/map/person's missing map/tower completions <br> <br>
+            
+            <b>Parameters: </b> <br>
+            <b>type</b>: Select WHAT the thing is you want to print missing completions for. Should match with whatever you put in the name option is. <br>
+            <b>name</b>: The name of the tower/combo/map/person. <br>
+            <b>map-or-tower</b>: Choose whether to print missing maps or towers <br> <br>
+
+             <b> Optional Parameters: </b> <br>
+            <b>impossible</b>: For the text version of this command, choose yes if you want to print the impossible maps/towers along with it <br>
+            <b>vertical</b>: For TOWER images only, select if you want a vertical layout version of the image <br></p>
+        </div>
+    </section>
+
+      <!-- print-specified-challenges -->
+    <section class="feature" id="specified">
+        <div class="feature-img">
+            <img src="images/4-print-specified-challenges.png" alt="Print Specified Challenges">
+        </div>
+
+        <div class="feature-content">
+            <h2><span>print-specified-challenges</span></h2>
+            <p>
+            Prints all challenges for the specified tower/combo/map/person, sorted by the point algorithm <br> <br>
+            
+            <b>Parameters: </b> <br>
+            <b>type</b>: Select WHAT the thing is you want to print missing completions for. Should match with whatever you put in the name option is. <br>
+            <b>name</b>: The name of the tower/combo/map/person. <br>
+            <b>start-rank</b>: The rank to start printing from<br> </p>
+
+        </div>
+    </section>
+
+     <!-- profile -->
+    <section class="feature" id="profile">
+        <div class="feature-img">
+            <img src="images/5-profile.png" alt="User Profile">
+        </div>
+
+        <div class="feature-content">
+            <h2><span>profile</span></h2>
+            <p>
+            Generates the profile of a given person and a summary of their challenge completions. <br> <br>
+            
+            <b>Parameters: </b> <br>
+            <b>user</b>: The user to display <br>
+          </p>
+
+        </div>
+    </section>
+
+      <!-- special-missing-challenges -->
+    <section class="feature" id="special-missing">
+        <div class="feature-img">
+            <img src="images/6-special-missing-completions.png" alt="Special Print Missing Completions">
+        </div>
+
+        <div class="feature-content">
+            <h2><span>special-missing-completions</span></h2>
+            <p>
+           Same as print-missing-completions except for 2TC/2TCC where you input a map and a tower, 
+           and it produces the other tower’s in the combo that haven’t been done <br> <br>
+            
+            <b>Parameters: </b> <br>
+            <b>map</b>: Choose the map <br>
+            <b>tower </b>: Choose the first tower in the combo<br><br>
+
+             <b> Optional Parameters: </b> <br>
+            <b>vertical</b>: For TOWER images only, select if you want a vertical layout version of the image <br></p>
+        </div>
+    </section>
+
+      <!-- specific-leaderboard -->
+    <section class="feature" id="specific">
+        <div class="feature-img">
+            <img src="images/7-specific-leaderboard.png" alt="Specific Leaderboard">
+        </div>
+
+        <div class="feature-content">
+            <h2><span>specific-leaderboard</span></h2>
+            <p>
+           Prints a specific leaderboard for the given parameters, sorted by completion amount. <br> <br>
+            
+            <b>Parameters: </b> <br>
+            <b>revolve</b>: Select WHAT the thing is that you want to print the leaderboard for. Should match with whatever you put in the name option is. <br> 
+            <b>name</b>: The name of the tower/combo/map/person. <br> 
+            <b>type</b>: The type of stats to print on the leaderboard. (ex: People for the top 10 people)<br> 
+            </p>
+        </div>
+    </section>
+
+
+    <!-- Misc Section-->
+    <section class="commands" id="misc">
+        <h2 class="heading"><span>Miscellaneous </span> Commands</h2>
+        <div class="feature-content">
+        <p>
+            Other commands to help with miscellaneous tasks.
+        </p>
+        </div>
+        <div class="command-box">
+            <div class="command-card">
+                <h3>calc-points</h3>
+                <img src="images/8-calc-points.png" alt="calc-points">
+                <p>Calculates theoretical points for a theoretical completion <br> <br>
+                <b>Parameters: </b> <br>
+                <b>entity </b>: Enter a tower, or a combination of towers if its a 2TC/2TCC <br>
+                <b>map </b>: Enter the map the completion is on <br>
+                 <b>og</b>: Select yes if you want to set your theoretical combo as an “og combo”, giving it extra points <br>
+                 </p>
+            </div>
+            <div class="command-card">
+                <h3>print-crowns</h3>
+                <img src="images/9-print-crowns.png" alt="print-crowns">
+                <p>Prints the user's crowns for maps, towers, or combos, aka all maps, towers, or combos which they have the most completions for
+                    on that challenge. <br> <br>
+                <b>Parameters: </b> <br>
+                <b>user</b>: The user to display <br>
+                <b>type </b>: Choose whether to print crowns for Towers, Maps, or Combos<br>
+                 </p>
+            </div>
+            <div class="command-card">
+                <h3>random-challenge</h3>
+                <img src="images/10-random-challenge.png" alt="Random Challenge">
+                <p>Generates a random challenge that is not completed yet to do, can filter by map/tower/combo if desired.
+                    Uses an algorithm that attempts to generate reasonably possible challenges <br> <br>
+                <b>Optional Parameters: </b> <br>
+                <b>name </b>: Use to filter by a certain tower/map/combo <br></p>
+            </div>
+            <div class="command-card">
+                <h3>load</h3>
+                <img src="images/11-load.png" alt="Load">
+                <p>Use this command to reload API data if necessary. <br> <br></p>
+            </div>
+             <div class="command-card">
+                <h3>thumbnail</h3>
+                <img src="images/12-thumbnail.png" alt="Load">
+                <p>Use this command to generate a thumbnail prototype. <br> <br>
+                    <b>Parameters: </b> <br>
+                <b>map</b>: The map to use as the background <br>
+                <b>tower1 </b>: The first tower to use<br>
+                <b>tower2 </b>: The second tower to use<br>
+                <b>text </b>: The text to use<br>
+                 </p>
+            </div>
+              <div class="command-card">
+                <h3>ncs</h3>
+                <img src="images/13-ncs.png" alt="Load">
+                <p>Use this command to generate a recommendation for non-copyrighted music to use. <br> <br>
+                    <b>Parameters: </b> <br>
+                <b>duration</b>: The total duration of songs to recommend <br>
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+
+
+</html>
+
